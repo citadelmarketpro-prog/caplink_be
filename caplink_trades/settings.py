@@ -156,6 +156,7 @@ REST_FRAMEWORK = {
     ],
     "DEFAULT_THROTTLE_RATES": {
         "register": "5/hour",
+        "contact": "5/hour",
     },
 }
 
